@@ -22,6 +22,8 @@
 
 [National Archives](https://www.nationalarchives.gov.uk/about/freedom-of-information/information-requests/)
 
+[National Highways](https://nationalhighways.disclosurelog.co.uk/)
+
 [Natural resources Wales](https://naturalresources.wales/about-us/contact-us/freedom-of-information-disclosure-of-logs/?lang=en) | Catalogue of requests and action only, no responses
 
 [North Tyneside council](https://my.northtyneside.gov.uk/category/816/disclosure-log)

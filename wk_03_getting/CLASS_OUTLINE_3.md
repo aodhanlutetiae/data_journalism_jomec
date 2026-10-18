@@ -1,5 +1,7 @@
 **PREPARATORY WORK**
 
+NOTE: include ChatGPT etc for sourcing data!!
+
 - Read some FOI material from [Reading List](https://data-journalism-reading.readthedocs.io/en/latest/foi.html:
 	- Amin 2021 report. Executive summary & Key findings
 	- Peter Geogheon 2021
