@@ -11,7 +11,7 @@
 - [Election candidates data UK](https://candidates.democracyclub.org.uk/api/docs/next/)
 - [Electoral commission](https://api.electoralcommission.org.uk/docs/endpoints/)
 - [Energy performance certificates](https://epc.opendatacommunities.org/docs/api)
-- [Food hygiene UK](https://www.food.gov.uk/uk-food-hygiene-rating-data-api)
+- [Food hygiene UK](https://api.ratings.food.gov.uk/Help/Index)
 - [Football results](https://worldcup26.ir/football-api)
 - [Formula one](https://openf1.org/)
 - [Genderize: check names as male or female](https://genderize.io/documentation)
@@ -37,6 +37,7 @@
 
 — APIs requiring keys
 - [Amazon](https://webservices.amazon.com/paapi5/documentation/search-items.html)
+- [Bus data](https://data.bus-data.dft.gov.uk/)
 - [Charity Base](https://charitybase.uk/docs)
 - [Companies House](https://developer.company-information.service.gov.uk/api/docs/)
 - [DWP](https://stat-xplore.dwp.gov.uk/webapi/online-help/Open-Data-API.html)
@@ -44,23 +45,23 @@
 - [Facebook ad library (extra authentication)](https://www.facebook.com/ads/library/api)
 - [FEC (US)](https://api.open.fec.gov/developers/#/candidate/get_candidates_)
 - [Fire data from Nasa, FIRMS](https://firms.modaps.eosdis.nasa.gov/api/)
+- [Football data](https://www.football-data.org/)
 - [Global Fishing Watch](https://globalfishingwatch.org/our-apis/)
 - [Guardian](https://open-platform.theguardian.com/access/) & [explorer](https://open-platform.theguardian.com/explore/)
 - [Hansard via theyworkforyou](https://www.theyworkforyou.com/api/getHansard)
 - [Intl Union for Conservation of Nature, IUCN](https://api.iucnredlist.org/)
 - [Just giving](https://developer.justgiving.com)
 - [Land registry](https://use-land-property-data.service.gov.uk/api-information)
-- [Met office UK](https://www.metoffice.gov.uk/services/data/datapoint)
+- [Met office UK](https://datahub.metoffice.gov.uk/)
 - [Museum data UK](https://museumdata.uk/using-data/using-data-faqs/)
 - [National highways](https://developer.data.nationalhighways.co.uk/)
 - [NY Times](https://developer.nytimes.com/apis)
 - [Open Corporates (needs permission for free)](https://api.opencorporates.com/)
 - [Spotify](https://developer.spotify.com/documentation/web-api/)
 - [They work for you](https://www.theyworkforyou.com/api/)
-- [Twitter (extra authentication)](https://developer.twitter.com/en/docs/twitter-api)
 - [World cup 2026](https://github.com/rezarahiminia/worldcup2026)
 
-- APIs that cost money
+— APIs that cost money
 - [Google Places](https://developers.google.com/maps/documentation/places/web-service/overview)
 
 — See also
