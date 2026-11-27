@@ -1,6 +1,6 @@
 **SOME DISCLOSURE LOGS FOR FOI AND EIR**
 
-[Cardiff council](https://foi.cardiff.gov.uk/ENG/Pages/SearchFOI.aspx)
+[Cardiff council](https://foi.cardiff.gov.uk/FOI/Forms/2026eng.aspx)
 
 [Coventry city council](https://www.coventry.gov.uk/directory/45/a-to-z/A)
 

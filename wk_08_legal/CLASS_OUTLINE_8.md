@@ -1,3 +1,5 @@
+** INTRODUCE TIME SERIES HERE WITH THE 20 MPH DATA **
+
 **NEW**
 - NCTJ (and others) on use of AI in journalism
 

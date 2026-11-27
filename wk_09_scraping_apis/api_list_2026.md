@@ -1,6 +1,7 @@
 **APIs**
 
 — APIs without keys
+- [Care quality commissions](https://api-portal.service.cqc.org.uk/)
 - [Chargepoint Registry UK](https://chargepoints.dft.gov.uk/api/help) & [Open Charge Map](https://openchargemap.org/site/develop/api)
 - [Committee to Protect Journalists](https://cpj.org/data-api/)
 - [DEFRA APIs (list)](https://environment.data.gov.uk/apiportal)
@@ -11,6 +12,8 @@
 - [Electoral commission](https://api.electoralcommission.org.uk/docs/endpoints/)
 - [Energy performance certificates](https://epc.opendatacommunities.org/docs/api)
 - [Food hygiene UK](https://www.food.gov.uk/uk-food-hygiene-rating-data-api)
+- [Football results](https://worldcup26.ir/football-api)
+- [Formula one](https://openf1.org/)
 - [Genderize: check names as male or female](https://genderize.io/documentation)
 - [Hansard](https://api.parliament.uk/historic-hansard/api)
 - [London air quality](https://www.londonair.org.uk/Londonair/API/)
@@ -22,7 +25,10 @@
 - [Police UK](https://data.police.uk/docs/)
 - [Postcodes UK](https://postcodes.io/)
 - [Postcodes lookup UK](https://findthatpostcode.uk/#api)
+- [Public sector APIs (index)](https://www.api.gov.uk/index#uk-public-sector-apis)
 - [Register of Members' Interests](https://interests-api.parliament.uk/index.html)
+- [Sport England: sport infrastructure](https://www.activeplacespower.com/pages/downloads#ap_apis)
+- [Senedd](https://business.senedd.wales/mgwebservice.asmx) | SOAP web service (Simple Access Object Protocol)
 - [Stats Wales](https://api.stats.gov.wales/v1/docs/)
 - [Transport for London (Tfl)](https://api-portal.tfl.gov.uk/api-details)
 - [UK government APIs](https://www.api.gov.uk/index/#index)
@@ -33,6 +39,7 @@
 - [Amazon](https://webservices.amazon.com/paapi5/documentation/search-items.html)
 - [Charity Base](https://charitybase.uk/docs)
 - [Companies House](https://developer.company-information.service.gov.uk/api/docs/)
+- [DWP](https://stat-xplore.dwp.gov.uk/webapi/online-help/Open-Data-API.html)
 - [Europeana](https://pro.europeana.eu/page/apis)
 - [Facebook ad library (extra authentication)](https://www.facebook.com/ads/library/api)
 - [FEC (US)](https://api.open.fec.gov/developers/#/candidate/get_candidates_)
@@ -40,17 +47,24 @@
 - [Global Fishing Watch](https://globalfishingwatch.org/our-apis/)
 - [Guardian](https://open-platform.theguardian.com/access/) & [explorer](https://open-platform.theguardian.com/explore/)
 - [Hansard via theyworkforyou](https://www.theyworkforyou.com/api/getHansard)
+- [Intl Union for Conservation of Nature, IUCN](https://api.iucnredlist.org/)
 - [Just giving](https://developer.justgiving.com)
 - [Land registry](https://use-land-property-data.service.gov.uk/api-information)
 - [Met office UK](https://www.metoffice.gov.uk/services/data/datapoint)
 - [Museum data UK](https://museumdata.uk/using-data/using-data-faqs/)
+- [National highways](https://developer.data.nationalhighways.co.uk/)
 - [NY Times](https://developer.nytimes.com/apis)
 - [Open Corporates (needs permission for free)](https://api.opencorporates.com/)
 - [Spotify](https://developer.spotify.com/documentation/web-api/)
 - [They work for you](https://www.theyworkforyou.com/api/)
 - [Twitter (extra authentication)](https://developer.twitter.com/en/docs/twitter-api)
+- [World cup 2026](https://github.com/rezarahiminia/worldcup2026)
+
+- APIs that cost money
+- [Google Places](https://developers.google.com/maps/documentation/places/web-service/overview)
 
 — See also
+- [Civic tech](https://civictech.guide/build#api)
 - [General purpose list of APIs](https://github.com/public-apis/public-apis)
 - [ISS(http)](http://open-notify.org/Open-Notify-API/) & [ISS(https)](https://wheretheiss.at/w/developer)
 - [Nasa](https://api.nasa.gov/)
