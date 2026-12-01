@@ -53,7 +53,7 @@
 - [NY Times](https://developer.nytimes.com/apis)
 - [Open Corporates (needs permission for free)](https://api.opencorporates.com/)
 - [Public sector, UK](https://www.api.gov.uk/#uk-public-sector-apis)
-- [Spotify](https://developer.spotify.com/documentation/web-api/)
+- [Spotify](https://developer.spotify.com/documentation/web-api/) (requires premium account)
 - [They work for you](https://www.theyworkforyou.com/api/)
 
 — APIs that cost money
