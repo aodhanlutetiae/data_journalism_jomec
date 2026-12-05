@@ -1,6 +1,8 @@
 
 ## Introduction to Linear Regression for Journalists
 
+Includes law for data
+
 **Libraries required**
 - Installs: pandas, matplotlib, numpy, statsmodels  
 
@@ -13,7 +15,6 @@
 **Workshop**
 
 Percentage of poor in Welsh LSOA ~ Percentage of homes without a car (n=1917)
-
 
 **Stories**
 
@@ -28,7 +29,7 @@ Run Much Faster. What if That’s Actually True? (2018)](https://www.nytimes.com
 
 [Gao & Gill. A very Dutch scandal, Significance, 2023](https://academic.oup.com/jrssig/article/20/4/8/7233204) & [Economist reporting of](bit.ly/42Tg5Ls)
 
-- [Williams & Smith, FT, June 2026. This town received a £96mn post-Brexit makeover. It voted Reform anyway](https://www.ft.com/content/a1085f61-2089-4a80-9bd3-4af7737fef4b?syn-25a6b1a6=1)
+[Williams & Smith, FT, June 2026. This town received a £96mn post-Brexit makeover. It voted Reform anyway](https://www.ft.com/content/a1085f61-2089-4a80-9bd3-4af7737fef4b?syn-25a6b1a6=1)
 
 
 **Reading & resources (not required, except perhaps Wheelan)**

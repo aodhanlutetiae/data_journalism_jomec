@@ -1,5 +1,7 @@
 **PREPARATORY WORK**
 
+Includes press conference exercise.
+
 - Import Beautiful Soup, Requests and Playwright libraries
 
 **JOURNALISM**

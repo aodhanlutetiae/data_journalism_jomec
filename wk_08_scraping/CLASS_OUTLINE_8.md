@@ -1,5 +1,7 @@
 ** INTRODUCE TIME SERIES HERE WITH THE 20 MPH DATA **
 
+- Includes phone interviewing exercise
+
 **NEW**
 - NCTJ (and others) on use of AI in journalism
 
