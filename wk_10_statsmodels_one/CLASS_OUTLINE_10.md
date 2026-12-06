@@ -1,7 +1,11 @@
 
 ## Introduction to Linear Regression for Journalists
 
-Includes law for data
+This class includes Law for data, which covers mainly:
+
+- data protection (including defamation and privacy)
+- subject access requests
+- database rights
 
 **Libraries required**
 - Installs: pandas, matplotlib, numpy, statsmodels  
@@ -21,9 +25,12 @@ Percentage of poor in Welsh LSOA ~ Percentage of homes without a car (n=1917)
 [Nike Says Its $250 Running Shoes Will Make You
 Run Much Faster. What if That’s Actually True? (2018)](https://www.nytimes.com/interactive/2018/07/18/upshot/nike-vaporfly-shoe-strava.html)
 
+[ This article is more than 4 months old
+Risk of Parkinson’s disease may increase with prolonged exposure to road traffic noise. Guardian, 2026](https://www.theguardian.com/society/2026/jul/23/road-traffic-noise-parkinsons-disease-study-health)
+
 [When scores seem too good to believe. USA Today, 2011](https://www.chalkbeat.org/colorado/2011/3/6/21087856/when-scores-seem-too-good-to-believe/)
 
-[AP analysis: Unemployment, income affect life expectancy (2018)](https://apnews.com/article/66ac44186b6249709501f07a7eab36da). See 
+[AP analysis: Unemployment, income affect life expectancy (2018)](https://apnews.com/article/66ac44186b6249709501f07a7eab36da).  
 
 [Shielded. Reuters, 2021](https://www.reuters.com/investigates/section/usa-police-immunity/) & [methodology](https://www.reuters.com/investigates/special-report/usa-police-immunity-methodology/)
 
@@ -32,7 +39,7 @@ Run Much Faster. What if That’s Actually True? (2018)](https://www.nytimes.com
 [Williams & Smith, FT, June 2026. This town received a £96mn post-Brexit makeover. It voted Reform anyway](https://www.ft.com/content/a1085f61-2089-4a80-9bd3-4af7737fef4b?syn-25a6b1a6=1)
 
 
-**Reading & resources (not required, except perhaps Wheelan)**
+**Reading & resources (ignore, except perhaps Wheelan)**
 
 - Ellenberg, Jordan. Everyone is obese. *How not to be wrong*. 2014. p. 50-61. [Library hard copy]
 
