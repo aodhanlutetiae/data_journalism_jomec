@@ -1,8 +1,6 @@
 **PREPARATORY WORK**
 
-None
-
-Is this the best use of an API?
+Good use of an API?
 https://yesterpedia.puntofisso.net/
 
 **JOURNALISM**
@@ -27,6 +25,5 @@ https://yesterpedia.puntofisso.net/
 **HOMEWORK**
 - Write up presser as article or key points
 
-**WORKSHOP**
-Implement an API in a page or app
+
 

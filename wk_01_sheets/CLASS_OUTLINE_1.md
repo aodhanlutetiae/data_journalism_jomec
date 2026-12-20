@@ -12,10 +12,7 @@
 
 **STORYTELLING**
 
-How to find a news story in data, from [reading list](https://dj-reading.readthedocs.io/en/latest/#storytelling-with-data):
-- Bradshaw (2019 blogpost)
-- NYT
-- Bastien
+How to find a news story in data, from [reading list](https://dj-reading.readthedocs.io/en/latest/#storytelling-with-data): Bradshaw (2019 blogpost), NYT, Bastien
 
 **DATA**
 

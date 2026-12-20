@@ -8,7 +8,7 @@
 
 **JOURNALISM**
 
-- Codes: IPSO, OFCOM, (& Impress)
+- Codes: IPSO, OFCOM, (& Impress). ICO Code covered in wk 10.
 - Guidelines: BBC, NUJ
 
 **PRACTICE**
@@ -20,13 +20,3 @@
 
 - Finish numbers copy
 - Complete [NCTJ course on polls and surveys](https://skillsacademy.nctj.com/course/view.php?id=84)
-
-**WORKSHOP**
-
-- [US election data (historical)](https://www.presidency.ucsb.edu/statistics/elections)
-
-**NOT COVERED**
-Will form basis of next classes with numbers
-- linear regression
-- confidence intervals
-- p-values, statistical tests and statistical significance

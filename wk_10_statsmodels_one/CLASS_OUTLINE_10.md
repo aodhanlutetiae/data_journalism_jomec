@@ -1,11 +1,7 @@
+**PREPARATORY WORK**
+Reading?
 
-## Introduction to Linear Regression for Journalists
-
-This class includes Law for data, which covers mainly:
-
-- data protection (including defamation and privacy)
-- subject access requests
-- database rights
+An introduction to Linear Regression for journalists
 
 **Libraries required**
 - Installs: pandas, matplotlib, numpy, statsmodels  
@@ -15,10 +11,6 @@ This class includes Law for data, which covers mainly:
 - Notebook 1: Weight ~ Height (n=25)
 - Notebook 2: Wage ~ Goals (n=20). 
 - Notebook 3: Reform ~ Turnout (n=32)
-
-**Workshop**
-
-Percentage of poor in Welsh LSOA ~ Percentage of homes without a car (n=1917)
 
 **Stories**
 
@@ -37,7 +29,6 @@ Run Much Faster. What if That’s Actually True? (2018)](https://www.nytimes.com
 
 [Williams & Smith, FT, June 2026. This town received a £96mn post-Brexit makeover. It voted Reform anyway](https://www.ft.com/content/a1085f61-2089-4a80-9bd3-4af7737fef4b?syn-25a6b1a6=1)
 
-
 **Reading & resources (ignore, except perhaps Wheelan)**
 
 - Ellenberg, Jordan. Everyone is obese. *How not to be wrong*. 2014. p. 50-61. [Library hard copy]
@@ -55,6 +46,18 @@ Run Much Faster. What if That’s Actually True? (2018)](https://www.nytimes.com
 - [Stray, Jonathan. Statistics 1 lecture, 2018](https://www.youtube.com/watch?v=zQOzkOUhRFI)
 
 - [Soma, Jonathan. Investigate.ai](https://investigate.ai/projects/)
+
+
+**LEGAL**
+
+- DPDI (coming) GDPR 2016 & UK GDPR; Data Protection Act 2018, PECR
+<!-- - [Data protection and digital information bill](https://bills.parliament.uk/bills/3430) -->
+- Official Secrets Act 1989 & Computer Misuse Act 1990
+- SAR (<--> in both directions!)
+- Data protection as an attack on journalists (reputation 'management') & blocking
+- Other stuff: copyright, OGL, Land data licence
+- Data protection as a beat
+- McNae's: what we need to know (to look up)
 
 
 

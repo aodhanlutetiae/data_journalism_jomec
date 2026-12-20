@@ -25,6 +25,7 @@ Data journalism at its broadest sees any information in a digitised form as a po
     Week 11 — Machine learning: case study
 
 **Workshops**
+
 The workshops run every week are available on a [separate Github repository](https://github.com/CompJCDF/workshops26).
 
 **Course resources**

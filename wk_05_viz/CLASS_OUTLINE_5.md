@@ -20,7 +20,3 @@
 **HOMEWORK**
 
 - Make one of today's charts in Datawrapper or Flourish
-
-**WORKSHOP**
-
-- Visualise housing data with [rental data](https://www.ons.gov.uk/peoplepopulationandcommunity/housing/datasets/privaterentalaffordabilityengland) and [house building](https://www.ons.gov.uk/peoplepopulationandcommunity/housing/datasets/ukhousebuildingpermanentdwellingsstartedandcompleted)

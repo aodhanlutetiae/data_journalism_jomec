@@ -8,7 +8,7 @@
 
 **JOURNALISM**
 
-- How to write news: main principles, and writing PIG and SCHOOLBUS
+- How to write news: main principles, and writing PIG and SCHOOLBUS stories.
 
 **DATA**
 
@@ -21,6 +21,3 @@
 - Get a notebook running with 'Hello World!'
 - FOI prep reading from [reading list](https://data-journalism-reading.readthedocs.io/en/latest/foi.html): Amin 2021 report. Executive summary & Key findings, Peter Geogheon 2021, Burgess “103” and “2017”.
 
-**WORKSHOP**
-
-[Labour and Conservative donations data](http://search.electoralcommission.org.uk) and some javascript

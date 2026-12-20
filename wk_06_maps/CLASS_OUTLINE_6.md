@@ -3,7 +3,6 @@
 - Complete a chart in Datawrapper
 
 **DATA CONCEPTS**
-
 - Maps as fundamental to news; maps as lies; tools & files; lat-long, easting-northing &  projections; ONS areas for mapping UK
 
 **JOURNALISM**
@@ -19,11 +18,3 @@
 **HOMEWORK**
 
 - Import pandas library in a notebook and use it to read in a csv file
-
-**WORKSHOP**
-
-- COP 29 curtain raiser
-
-**LAW (2/3)**
-
-- Reporting crime (incident to sentencing) & defamation quiz
