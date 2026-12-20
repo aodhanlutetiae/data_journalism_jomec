@@ -33,11 +33,3 @@ Not used
 - [Senedd expenses, to Sept 2026](https://allowances.assembly.wales/)
 — Review reading list in class, with commentary.
 
-[Harford, Tim. "Ponder your personal experience". *How to make the world add up. Ten rules for thinking differently about numbers*. Bridge Street Press, 2020](https://librarysearch.cardiff.ac.uk/permalink/44WHELF_CAR/1fseqj3/alma9912164477902420) and on class drive.
-
-[Pilhofer, Aron. Getting started with datajournalism. 2017. 40’ Video](https://www.youtube.com/watch?v=DYzDnufwHNE)
-
-**WORKSHOP**
-
-Nobel (peace) prize winner announced this week. 
-Dataset of prize winners on Kaggle, with betting odds, Nobel prize website and Wikipedia entry.

@@ -15,14 +15,17 @@ Data journalism at its broadest sees any information in a digitised form as a po
     Week 1 — Stories in spreadsheets & sourcing news
     Week 2 — Stories in spreadsheets & writing news 1
     Week 3 — Getting data & FOI
-    Week 4 — Numbers-statistics & journalism codes
+    Week 4 — Numbers-statistics & journalism Codes
     Week 5 — Data visualisation & subediting
     Week 6 — Mapping & writing news 2
     Week 7 — Pandas 
     Week 8 — Scraping & phone interviews
     Week 9 — APIs & press conferences
     Week 10 — Linear regression & data law
-    Week 11 — Machine learning
+    Week 11 — Machine learning: case study
+
+**Workshops**
+The workshops run every week are available on a [separate Github repository](https://github.com/CompJCDF/workshops26).
 
 **Course resources**
 
