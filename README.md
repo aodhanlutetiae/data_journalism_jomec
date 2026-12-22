@@ -18,7 +18,7 @@ Data journalism at its broadest sees any information in a digitised form as a po
     Week 4 — Numbers-statistics & journalism Codes
     Week 5 — Data visualisation & subediting
     Week 6 — Mapping & writing news 2
-    Week 7 — Pandas 
+    Week 7 — Pandas  for large datasets
     Week 8 — Scraping & phone interviews
     Week 9 — APIs & press conferences
     Week 10 — Linear regression & data law
@@ -26,7 +26,7 @@ Data journalism at its broadest sees any information in a digitised form as a po
 
 **Workshops**
 
-The workshops run every week are available on a [separate Github repository](https://github.com/CompJCDF/workshops26).
+The workshops we ran every week are available on a [separate Github repository](https://github.com/CompJCDF/workshops26).
 
 **Course resources**
 
