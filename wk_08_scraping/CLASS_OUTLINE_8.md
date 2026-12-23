@@ -1,14 +1,13 @@
 **PREPARATORY WORK**
 
-Includes press conference exercise.
-
 - Import Beautiful Soup, Requests and Playwright libraries
 
 **JOURNALISM**
 
+- Includes phone interviewing exercise
 - Review stories built via scraping
 - Legal & ethical for scraping
-- Not doing (today): selenium, undocumented APIs, xpath & selectors
+- Not doing (today): Selenium etc., undocumented APIs, xpath & selectors
 
 **SCRAPING SITES**
 
@@ -37,12 +36,4 @@ Practice for home:
 - [Freecodecamp course on beautiful soup](https://www.freecodecamp.org/news/how-to-scrape-websites-with-python/)
 
 - [Datacamp course on xpath and scrapy](https://learn.datacamp.com/courses/web-scraping-with-python)
-
-- Includes phone interviewing exercise
-
-**PRACTICE**
-<!-- Quiz
-https://docs.google.com/forms/d/1-8Ics9A-WiKiO2SO7ochYSkUBnBNTjDAAEjrX2lk4Q4/edit
-Data work
-https://ico.org.uk/action-weve-taken/data-security-incident-trends/ -->
 

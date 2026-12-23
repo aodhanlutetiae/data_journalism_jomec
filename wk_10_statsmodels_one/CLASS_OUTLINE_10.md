@@ -10,20 +10,20 @@
 
 **Stories**
 
-[Nike Says Its $250 Running Shoes Will Make You
+- [Nike Says Its $250 Running Shoes Will Make You
 Run Much Faster. What if That’s Actually True? (2018)](https://www.nytimes.com/interactive/2018/07/18/upshot/nike-vaporfly-shoe-strava.html)
 
-[Risk of Parkinson’s disease may increase with prolonged exposure to road traffic noise. Guardian, 2026](https://www.theguardian.com/society/2026/jul/23/road-traffic-noise-parkinsons-disease-study-health)
+- [Risk of Parkinson’s disease may increase with prolonged exposure to road traffic noise. Guardian, 2026](https://www.theguardian.com/society/2026/jul/23/road-traffic-noise-parkinsons-disease-study-health)
 
-[When scores seem too good to believe. USA Today, 2011](https://www.chalkbeat.org/colorado/2011/3/6/21087856/when-scores-seem-too-good-to-believe/)
+- [When scores seem too good to believe. USA Today, 2011](https://www.chalkbeat.org/colorado/2011/3/6/21087856/when-scores-seem-too-good-to-believe/)
 
-[AP analysis: Unemployment, income affect life expectancy (2018)](https://apnews.com/article/66ac44186b6249709501f07a7eab36da).  
+- [AP analysis: Unemployment, income affect life expectancy (2018)](https://apnews.com/article/66ac44186b6249709501f07a7eab36da).  
 
-[Shielded. Reuters, 2021](https://www.reuters.com/investigates/section/usa-police-immunity/) & [methodology](https://www.reuters.com/investigates/special-report/usa-police-immunity-methodology/)
+- [Shielded. Reuters, 2021](https://www.reuters.com/investigates/section/usa-police-immunity/) & [methodology](https://www.reuters.com/investigates/special-report/usa-police-immunity-methodology/)
 
-[Gao & Gill. A very Dutch scandal, Significance, 2023](https://academic.oup.com/jrssig/article/20/4/8/7233204) & [Economist reporting of](bit.ly/42Tg5Ls)
+- [Gao & Gill. A very Dutch scandal, Significance, 2023](https://academic.oup.com/jrssig/article/20/4/8/7233204) & [Economist reporting of](bit.ly/42Tg5Ls)
 
-[Williams & Smith, FT, June 2026. This town received a £96mn post-Brexit makeover. It voted Reform anyway](https://www.ft.com/content/a1085f61-2089-4a80-9bd3-4af7737fef4b?syn-25a6b1a6=1)
+- [Williams & Smith, FT, June 2026. This town received a £96mn post-Brexit makeover. It voted Reform anyway](https://www.ft.com/content/a1085f61-2089-4a80-9bd3-4af7737fef4b?syn-25a6b1a6=1)
 
 **Reading & resources (not used for this class)**
 

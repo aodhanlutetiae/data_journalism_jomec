@@ -8,7 +8,7 @@
 
 **JOURNALISM**
 
-- Codes: IPSO, OFCOM, (& Impress). ICO Code covered in wk 10.
+- Codes: IPSO, OFCOM, (& Impress). ICO data protection Code covered in wk 10.
 - Guidelines: BBC, NUJ
 
 **PRACTICE**

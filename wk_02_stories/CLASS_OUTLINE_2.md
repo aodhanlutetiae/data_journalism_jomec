@@ -19,5 +19,5 @@
 
 - Write and email the JEWELLERY SHOP story
 - Get a notebook running with 'Hello World!'
-- FOI prep reading from [reading list](https://data-journalism-reading.readthedocs.io/en/latest/foi.html): Amin 2021 report. Executive summary & Key findings, Peter Geogheon 2021, Burgess “103” and “2017”.
+- FOI prep reading from [reading list](https://data-journalism-reading.readthedocs.io/en/latest/foi.html): Amin 2021 report, Peter Geogheon 2021, Burgess “103” and “2017”.
 

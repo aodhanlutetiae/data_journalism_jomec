@@ -1,4 +1,4 @@
-## Introduction to Machine Learning for journalists
+**READING?**
 
 - [Breiman, 2001](https://www2.math.uu.se/~thulin/mm/breiman.pdf)
 
@@ -8,7 +8,7 @@ We note how our *approach* is machine learning but that we're not yet dealing wi
 
 Then we consider how (broadly) journalists investigate data and the uses it's put to.
 
-Then we consider the case of Machine Bias, the food scores pilot, or something from Lighthouse Reports.
+Then we consider the case of Machine Bias, the food scores pilot, or stories from Lighthouse Reports.
 
 **Introduction**
 
@@ -20,7 +20,7 @@ Then we consider the case of Machine Bias, the food scores pilot, or something f
 
 [Buzzfeed methodology](https://buzzfeednews.github.io/2017-08-spy-plane-finder/)
 
-[Buzzfeed repo](https://github.com/BuzzFeedNews/2017-08-spy-plane-finder): **you will need the plane_features.csv and the train.csv**
+[Buzzfeed repo](https://github.com/BuzzFeedNews/2017-08-spy-plane-finder): **lane_features.csv and the train.csv needed**
 
 [Flight radar](https://www.flightradar24.com)
 
